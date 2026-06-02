@@ -1,0 +1,20 @@
+# Build artifacts
+/target/
+**/*.rs.bk
+
+# Environment (contains secrets — use .env.example instead)
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code internal
+.agents/
+.claude/
+skills-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
